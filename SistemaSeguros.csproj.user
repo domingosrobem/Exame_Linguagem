@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Forms\FormEditarApolice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormEmitirApolice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormGerirSinistros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormListaApolices.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\FormPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormRegistarSinistro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormRelatorioSinistros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormRenovacoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FormSegurados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

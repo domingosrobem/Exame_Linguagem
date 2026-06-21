@@ -1,0 +1,132 @@
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Black.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-BlackItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Bold.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-BoldItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraBold.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraLight.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Italic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Light.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-LightItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Medium.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-MediumItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Regular.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-SemiBold.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-Thin.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\Lato-ThinItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\LatoFont\OFL.txt
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\SistemaSeguros.exe
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\SistemaSeguros.deps.json
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\SistemaSeguros.runtimeconfig.json
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\SistemaSeguros.pdb
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\QuestPDF.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\bin\Debug\net8.0-windows\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.csproj.AssemblyReference.cache
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.AssemblyInfoInputs.cache
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.AssemblyInfo.cs
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.csproj.CoreCompileInputs.cache
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaS.60464E0F.Up2Date
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\refint\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.pdb
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.genruntimeconfig.cache
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\ref\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormEditarApolice.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.csproj.GenerateResource.cache
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormGerirSinistros.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormRegistarSinistro.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormRelatorioSinistros.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormSegurados.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormEmitirApolice.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormListaApolices.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormPrincipal.resources
+C:\Users\GOMES LOBÃO\Documents\SistemaSeguros (2)\obj\Debug\net8.0-windows\SistemaSeguros.Frm_Login.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Black.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-BlackItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Bold.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-BoldItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraBold.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraLight.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Italic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Light.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-LightItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Medium.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-MediumItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Regular.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-SemiBold.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-Thin.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\Lato-ThinItalic.ttf
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\LatoFont\OFL.txt
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\SistemaSeguros.exe
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\SistemaSeguros.deps.json
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\SistemaSeguros.runtimeconfig.json
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\SistemaSeguros.pdb
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\QuestPDF.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\bin\Debug\net8.0-windows\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.csproj.AssemblyReference.cache
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormEditarApolice.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormEmitirApolice.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormGerirSinistros.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormListaApolices.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormPrincipal.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormRegistarSinistro.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormRelatorioSinistros.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Forms.FormSegurados.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.Frm_Login.resources
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.csproj.GenerateResource.cache
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.AssemblyInfoInputs.cache
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.AssemblyInfo.cs
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.csproj.CoreCompileInputs.cache
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaS.60464E0F.Up2Date
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\refint\SistemaSeguros.dll
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.pdb
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\SistemaSeguros.genruntimeconfig.cache
+C:\Users\GOMES LOBÃO\Documents\Exame de Liguagem\SistemaSeguros\obj\Debug\net8.0-windows\ref\SistemaSeguros.dll
